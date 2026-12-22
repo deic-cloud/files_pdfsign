@@ -4,7 +4,7 @@
 	<id>files_pdfsign</id>
 	<name>PDF Signing</name>
 	<summary>Digitally sign and verify PDF files</summary>
-	<description>Sign PDF files with your ScienceData X.509 certificate (PAdES-LTV, via the pdf_sign service) and verify existing signatures — right from the Files app.</description>
+	<description>Sign PDF files with your X.509 certificate (PAdES-LTV, via the pdf_sign service) and verify existing signatures — right from the Files app.</description>
 	<version>0.1.0</version>
 	<licence>agpl</licence>
 	<author mail="fror@dtu.dk">Frederik Orellana, DTU</author>
